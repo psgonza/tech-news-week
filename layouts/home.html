@@ -1,0 +1,23 @@
+{{ define "main" }}
+  {{ with .Content }}
+    <div class="index-content">{{ . }}</div>
+  {{ end }}
+
+  {{ $editions := where .Site.RegularPages "Section" .Site.Params.contentTypeName }}
+  {{ $pager := .Paginate $editions.ByDate.Reverse }}
+  <div class="posts">
+    {{ range $pager.Pages }}
+      <article class="post home-edition">
+        <h2 class="post-title">
+          <a href="{{ .RelPermalink }}" rel="bookmark">{{ .Title }}</a>
+        </h2>
+        <div class="post-content">
+          {{ $prefix := .Date.Format "2006-01-02" }}
+          {{ $opening := printf `<h3 id="%s-${1}">` $prefix }}
+          {{ .Content | replaceRE `<h2 id="([^"]+)">` $opening | replaceRE `</h2>` "</h3>" | safeHTML }}
+        </div>
+      </article>
+    {{ end }}
+  </div>
+  {{ partial "pagination.html" . }}
+{{ end }}

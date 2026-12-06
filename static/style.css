@@ -5,8 +5,13 @@
   --accent: #9af4b4;
 }
 
-.post h2 {
+.post-content h2,
+.post-content h3 {
   margin-top: 2em;
+}
+
+.home-edition .post-content h3 {
+  font-size: 1.25em;
 }
 
 .post-content p {

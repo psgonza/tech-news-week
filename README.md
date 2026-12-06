@@ -19,7 +19,7 @@ Para preparar la salida se pasan los números elegidos, en el orden de publicaci
 python3 edicion.py edicion 2026-12-06 3 8
 ```
 
-Añade `--guardar` al aprobar una edición para incorporar su Markdown bilingüe al archivo. Hugo muestra tres semanas por página en cada idioma. En un despliegue futuro se publicará únicamente `build/edicion`, compilado con `--base-url` apuntando al dominio elegido. El ciclo semanal y el despliegue al VPS están pendientes.
+Añade `--guardar` al aprobar una edición para incorporar su Markdown bilingüe al archivo. Hugo muestra las noticias completas de tres semanas por página en cada portada. El archivo de ediciones y sus feeds RSS siguen disponibles por idioma.
 
 ## Historial en Git
 
