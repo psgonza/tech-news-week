@@ -1,0 +1,14 @@
+:root {
+  color-scheme: dark;
+  --background: #080808;
+  --foreground: #e6e9e7;
+  --accent: #9af4b4;
+}
+
+.post h2 {
+  margin-top: 2em;
+}
+
+.post-content p {
+  max-width: 76ch;
+}

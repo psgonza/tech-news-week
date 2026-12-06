@@ -1,0 +1,17 @@
+<ul class="menu menu--mobile">
+  <li class="menu__trigger">{{ if eq .Language.Lang "es" }}Menú{{ else }}Menu{{ end }}&nbsp;▾</li>
+  <li>
+    <ul class="menu__dropdown">
+      {{ range .Site.Menus.main }}
+        {{ if not .HasChildren }}
+          <li><a href="{{ .URL }}">{{ .Name }}</a></li>
+        {{ end }}
+      {{ end }}
+      {{ if .Site.Params.showLanguageSelector }}
+        {{ range .Translations | default .Site.Home.Translations }}
+          <li><a href="{{ .RelPermalink }}" hreflang="{{ .Language.Lang }}">{{ .Language.Label }}</a></li>
+        {{ end }}
+      {{ end }}
+    </ul>
+  </li>
+</ul>

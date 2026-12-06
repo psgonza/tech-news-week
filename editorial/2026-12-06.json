@@ -1,0 +1,148 @@
+{
+  "date": "2026-12-06",
+  "titles": {
+    "en": "Tech News Week · Nov 30–Dec 06, 2026",
+    "es": "Noticias de tecnología · 30 nov–06 dic 2026"
+  },
+  "stories": [
+    {
+      "id": 1,
+      "en": {
+        "topic": "Cloud",
+        "title": "AWS centralizes model access with Bedrock Gateway",
+        "what": "On December 1, AWS announced an invitation-only preview of Bedrock Gateway. It lets teams control which models people can use, set spending limits, and route requests to Bedrock or supported external providers.",
+        "why": "Organizations using multiple model providers can manage access and spending in one place. The preview is available to selected customers.",
+        "source_names": ["AWS announcement", "ITPro coverage"]
+      },
+      "topic": "Cloud",
+      "title": "AWS centraliza el acceso a modelos con Bedrock Gateway",
+      "what": "AWS anunció el 1 de diciembre una vista previa de acceso restringido para Bedrock Gateway. Permite controlar qué modelos usa cada equipo, asignar límites de gasto y dirigir solicitudes a Bedrock o a proveedores externos compatibles.",
+      "why": "Si una organización usa varios proveedores de IA, puede controlar acceso y gasto en un punto común. La disponibilidad sigue limitada a clientes admitidos en la vista previa.",
+      "sources": [
+        ["Anuncio de AWS", "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-bedrock-gateway-smart-routing-gated-preview/"],
+        ["Cobertura de ITPro", "https://www.itpro.com/it-infrastructure/live/aws-re-invent-2026-all-the-news-updates-and-announcements-from-the-day-one-keynote"]
+      ]
+    },
+    {
+      "id": 2,
+      "en": {
+        "topic": "Infrastructure and security",
+        "title": "Cloudflare brings its post-quantum migration forward to 2027",
+        "what": "Cloudflare moved its target for completing the transition to post-quantum cryptography from 2029 to 2027. The plan covers traffic encryption and certificate-based authentication. Mozilla also announced that it would accelerate its transition.",
+        "why": "Some traffic already uses quantum-resistant key exchange. The next step changes how servers and browsers prove their identity and requires coordination on standards and implementations.",
+        "source_names": ["Cloudflare roadmap", "Mozilla announcement"]
+      },
+      "topic": "Infraestructura y seguridad",
+      "title": "Cloudflare adelanta a 2027 su migración poscuántica",
+      "what": "Cloudflare adelantó de 2029 a 2027 el objetivo de completar su transición a criptografía poscuántica. El plan abarca tanto el cifrado del tráfico como la autenticación mediante certificados. Mozilla también anunció que acelerará su transición.",
+      "why": "Una parte del tráfico ya usa intercambio de claves resistente a ataques cuánticos. El paso siguiente afecta a cómo servidores y navegadores demuestran su identidad, y para eso deben coordinar cambios de estándares e implementación.",
+      "sources": [
+        ["Calendario de Cloudflare", "https://blog.cloudflare.com/project-quantum-leap"],
+        ["Comunicado de Mozilla", "https://blog.mozilla.org/en/mozilla/post-quantum-transition/"]
+      ]
+    },
+    {
+      "id": 3,
+      "en": {
+        "topic": "AI",
+        "title": "Mistral releases Clipstral for search across text, video, and images",
+        "what": "Mistral published Clipstral's weights and inference code under the Apache 2.0 license. The 1.2-billion-parameter model represents images, videos, and multilingual text in a shared search space.",
+        "why": "Developers can build search tools that find an image or clip from a text query, even when the source material is in another language. The license lets teams build and evaluate the system with their own data.",
+        "source_names": ["Mistral announcement and technical details"]
+      },
+      "topic": "IA",
+      "title": "Mistral publica Clipstral para buscar entre texto, vídeo e imágenes",
+      "what": "Mistral publicó los pesos y el código de inferencia de Clipstral bajo licencia Apache 2.0. El modelo, de unos 1.200 millones de parámetros, representa imágenes, vídeos y texto multilingüe en un espacio de búsqueda común.",
+      "why": "Se puede construir un buscador que encuentre un clip o una imagen a partir de una frase, incluso si el contenido original está en otro idioma. La licencia permite montar y evaluar el sistema con datos propios.",
+      "sources": [
+        ["Anuncio y ficha técnica de Mistral", "https://mistral.ai/news/mistral-multimodal-embed/"]
+      ]
+    },
+    {
+      "id": 4,
+      "en": {
+        "topic": "Applied AI",
+        "title": "Google releases MedGemma 2 for clinical tool development",
+        "what": "Google released MedGemma 2, a family of models based on Gemma 4 with downloadable weights. Google describes it as a starting point for supervised tools that work with authorized patient records or clinical guidelines. One variant can be tested on-device.",
+        "why": "On-device execution gives developers another way to prototype with sensitive data. Any clinical application built on the model requires its own validation.",
+        "source_names": ["Google Research announcement"]
+      },
+      "topic": "IA aplicada",
+      "title": "Google lanza MedGemma 2 para desarrollar herramientas clínicas",
+      "what": "Google publicó MedGemma 2, una familia de modelos con pesos disponibles basada en Gemma 4. La presenta como base para herramientas supervisadas que consulten historiales autorizados o trabajen con guías clínicas. Una variante permite experimentar en el propio dispositivo.",
+      "why": "La opción de ejecutar el modelo en local amplía las formas de prototipar con datos sensibles. El anuncio describe capacidades para desarrolladores y el uso de cada aplicación dependerá de su propia validación clínica.",
+      "sources": [
+        ["Anuncio de Google Research", "https://blog.google/innovation-and-ai/technology/health/medgemma-2/"]
+      ]
+    },
+    {
+      "id": 5,
+      "en": {
+        "topic": "Bitcoin",
+        "title": "Bitcoin falls below $50,000 amid concerns about cryptography",
+        "what": "The Associated Press reported that Bitcoin fell below $50,000 on Friday, December 4. The decline coincided with US warnings about discoveries affecting some cryptographic systems. Bitcoin Optech's weekly newsletter examined potential future risks to some keys.",
+        "why": "Cryptography news can move markets before the protocol itself changes. The reports cited here describe concerns and potential risks.",
+        "source_names": ["Associated Press coverage", "Bitcoin Optech, December 4 issue"]
+      },
+      "topic": "Bitcoin",
+      "title": "Bitcoin cae por debajo de 50.000 dólares en una semana de dudas sobre criptografía",
+      "what": "Associated Press informó de que Bitcoin cayó por debajo de los 50.000 dólares el viernes 4. El descenso coincidió con advertencias de EE. UU. sobre avances que afectan a algunos sistemas criptográficos. Bitcoin Optech dedicó parte de su boletín semanal al posible impacto futuro sobre ciertas claves.",
+      "why": "El episodio muestra que una noticia sobre criptografía puede afectar al mercado antes de que exista un cambio en el protocolo. Las fuentes citadas no acreditan un ataque contra Bitcoin.",
+      "sources": [
+        ["Cobertura de Associated Press", "https://apnews.com/article/1e6abba3256a98cad39f81ef2f42677d"],
+        ["Bitcoin Optech, edición del 4 de diciembre", "https://bitcoinops.org/en/newsletters/2026/12/04/"]
+      ]
+    },
+    {
+      "id": 6,
+      "en": {
+        "topic": "Blockchain",
+        "title": "The Ethereum Foundation issues a warning about BN254",
+        "what": "On December 6, the Ethereum Foundation issued a warning about BN254, a curve used by some applications to verify cryptographic proofs. The notice identifies affected protocols and distinguishes them from Ethereum's base layer.",
+        "why": "An application can depend on different security components than the underlying network. The impact depends on which proof system a project uses.",
+        "source_names": ["Ethereum Foundation advisory"]
+      },
+      "topic": "Blockchain",
+      "title": "La Ethereum Foundation alerta sobre la curva BN254",
+      "what": "La Ethereum Foundation publicó el 6 de diciembre un aviso sobre BN254, una curva empleada por determinadas aplicaciones que verifican pruebas criptográficas. El aviso distingue los protocolos afectados de la capa base de Ethereum.",
+      "why": "La seguridad de una aplicación puede depender de componentes distintos de los que protegen a su red. Para entender el alcance del aviso importa qué sistema de pruebas utiliza cada proyecto.",
+      "sources": [
+        ["Aviso de la Ethereum Foundation", "https://blog.ethereum.org/2026/12/06/bn254-security-warning"]
+      ]
+    },
+    {
+      "id": 7,
+      "en": {
+        "topic": "Stablecoins",
+        "title": "The BIS estimates most dollar stablecoins are held outside the US",
+        "what": "A Bank for International Settlements bulletin cites estimates putting between two-thirds and three-quarters of dollar stablecoin holdings outside the United States. The authors also look at the link between stablecoin demand and demand for short-term US government debt.",
+        "why": "The estimates show how stablecoins can give people outside the US access to dollars. The figures come from several estimation methods and should be read as a range.",
+        "source_names": ["BIS Bulletin 141"]
+      },
+      "topic": "Stablecoins",
+      "title": "El BIS sitúa la mayoría de las stablecoins en dólares fuera de EE. UU.",
+      "what": "Un boletín del Banco de Pagos Internacionales reúne estimaciones según las cuales entre dos tercios y tres cuartos de las tenencias de stablecoins ligadas al dólar estarían fuera de Estados Unidos. Los autores analizan también la relación con la demanda de deuda pública a corto plazo.",
+      "why": "Los datos ayudan a entender estas monedas como una vía para acceder al dólar en otros países. El porcentaje es una estimación a partir de varios métodos, no un censo de titulares.",
+      "sources": [
+        ["Boletín 141 del BIS", "https://www.bis.org/publications/bulletin-141-foreign-demand-stablecoins-and-us-dollar"]
+      ]
+    },
+    {
+      "id": 8,
+      "en": {
+        "topic": "Open source",
+        "title": "NixOS 26.11 updates the distribution and its package collection",
+        "what": "The NixOS project announced version 26.11, “Zokor,” on December 3. It includes GNOME 51 and GCC 16. Support for the previous 26.05 branch is scheduled to end in December.",
+        "why": "The release matters to people who manage machines or development environments declaratively. Its release notes document compatibility changes that can affect existing configurations.",
+        "source_names": ["NixOS release announcement"]
+      },
+      "topic": "Software abierto",
+      "title": "NixOS 26.11 renueva la distribución y su catálogo de paquetes",
+      "what": "El proyecto anunció NixOS 26.11, «Zokor», el 3 de diciembre. Incorpora GNOME 51 y GCC 16. La rama 26.05 tiene previsto terminar su soporte al cierre de diciembre.",
+      "why": "Interesa a quienes mantienen máquinas o entornos de desarrollo declarativos. Las notas recogen cambios de compatibilidad que conviene revisar antes de migrar una configuración existente.",
+      "sources": [
+        ["Anuncio de NixOS", "https://nixos.org/blog/announcements/2026/nixos-2611/"]
+      ]
+    }
+  ]
+}

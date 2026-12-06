@@ -1,0 +1,74 @@
+baseURL = "/"
+defaultContentLanguage = "en"
+title = "Tech News Week"
+theme = "terminal"
+
+[pagination]
+pagerSize = 3
+
+[markup.highlight]
+noClasses = false
+
+[params]
+subtitle = "A weekly roundup of cloud, AI, Bitcoin, and open source."
+contentTypeName = "editions"
+centerTheme = true
+showMenuItems = 2
+showLanguageSelector = true
+autoCover = false
+readMore = "Read issue"
+dateFormat = "Jan 02, 2006"
+newerPosts = "Newer weeks"
+olderPosts = "Older weeks"
+
+[languages.en]
+locale = "en-US"
+label = "English"
+weight = 1
+
+[languages.en.params.logo]
+logoText = "Tech News Week"
+logoHomeLink = "/"
+
+[[languages.en.menu.main]]
+name = "Editions"
+url = "/editions/"
+weight = 10
+
+[[languages.en.menu.main]]
+name = "RSS"
+url = "/editions/index.xml"
+weight = 20
+
+[languages.es]
+locale = "es-ES"
+label = "Español"
+title = "Noticias de tecnología"
+weight = 2
+
+[languages.es.params]
+subtitle = "Un resumen semanal de cloud, IA, Bitcoin y software abierto."
+readMore = "Leer edición"
+dateFormat = "02/01/2006"
+newerPosts = "Semanas más recientes"
+olderPosts = "Semanas anteriores"
+
+[languages.es.params.logo]
+logoText = "Tech News Week"
+logoHomeLink = "/es/"
+
+[languages.es.permalinks.page]
+editions = "/ediciones/:slug/"
+
+[languages.es.permalinks.section]
+editions = "/ediciones/"
+
+[[languages.es.menu.main]]
+name = "Ediciones"
+url = "/es/ediciones/"
+weight = 10
+
+[[languages.es.menu.main]]
+name = "RSS"
+url = "/es/ediciones/index.xml"
+weight = 20
