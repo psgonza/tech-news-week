@@ -2,6 +2,14 @@
 
 Blog bilingüe con Hugo y el tema [Terminal](https://themes.gohugo.io/themes/hugo-theme-terminal/) de panr. Inglés en `/` y español en `/es/`. La copia del tema corresponde a `8ef994c0e0303861b1204d1248541af06c9bfea6` y conserva su licencia MIT.
 
+## Criterios editoriales
+
+La selección semanal cubre cloud, IA, Bitcoin, blockchain, software abierto y seguridad. Prepara una lista numerada de las novedades más relevantes de los últimos siete días. La edición incluye los titulares elegidos y explica en ambos idiomas qué pasó y por qué importa.
+
+En seguridad, prioriza CVE con explotación confirmada, fallos de gran impacto en software muy usado e incidentes relevantes en cloud, infraestructura o cadena de suministro. Una actualización importante de una noticia anterior también puede entrar si cambia el alcance, la evidencia de explotación o el parche disponible.
+
+Contrasta la explotación con el [catálogo KEV de CISA](https://github.com/cisagov/kev-data). Comprueba productos, versiones afectadas y mitigaciones en el aviso original del fabricante o mantenedor. Usa [GitHub Advisory Database](https://github.com/advisories) y [Debian Security](https://www.debian.org/security/) como fuentes adicionales. Para cada CVE, incluye su identificador, quién está afectado, el estado de explotación según las fuentes y dónde consultar el parche o la mitigación.
+
 ## Probar la edición
 
 Con Python 3.10 o superior y Hugo en el PATH:
