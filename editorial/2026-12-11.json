@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-11",
+  "titles": {
+    "en": "Tech News Week · Dec 05–Dec 11, 2026",
+    "es": "Noticias de tecnología · 05 dic–11 dic 2026"
+  },
+  "stories": [
+    {
+      "id": 1,
+      "en": {
+        "topic": "Cloud & policy",
+        "title": "The EU designates AWS and Azure as cloud gatekeepers",
+        "what": "On December 8, the European Commission designated AWS and Microsoft Azure under the Digital Markets Act. The companies have six months to bring the designated cloud services into compliance with the applicable obligations.",
+        "why": "These are the first cloud services designated under the DMA. The decision puts switching costs and dependence on individual providers on the EU’s cloud competition agenda.",
+        "source_names": [
+          "European Commission decision"
+        ]
+      },
+      "topic": "Cloud y regulación",
+      "title": "La UE designa a AWS y Azure como guardianes de acceso en cloud",
+      "what": "El 8 de diciembre, la Comisión Europea designó a AWS y Microsoft Azure en virtud de la Ley de Mercados Digitales. Las compañías disponen de seis meses para adaptar los servicios designados a las obligaciones aplicables.",
+      "why": "Son los primeros servicios de cloud designados bajo esta ley. La decisión pone el coste de cambiar de proveedor y la dependencia de sus servicios en el centro del debate sobre competencia en la nube.",
+      "sources": [
+        [
+          "Decisión de la Comisión Europea",
+          "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en"
+        ]
+      ]
+    },
+    {
+      "id": 2,
+      "en": {
+        "topic": "Cybersecurity",
+        "title": "Microsoft patches actively exploited IIS vulnerabilities",
+        "what": "Microsoft issued December updates for Windows web servers running IIS and ASP.NET on .NET Framework. CERT-EU reports observed exploitation of CVE-2026-142748 and says Microsoft confirmed active exploitation of CVE-2026-105519, fixed in an emergency IIS update on December 10.",
+        "why": "CERT-EU recommends prioritizing internet-facing IIS servers and applying the relevant .NET Framework and Windows updates. Its advisory identifies affected installations and links the patches.",
+        "source_names": [
+          "CERT-EU advisory and patch links"
+        ]
+      },
+      "topic": "Ciberseguridad",
+      "title": "Microsoft corrige vulnerabilidades de IIS explotadas activamente",
+      "what": "Microsoft publicó actualizaciones de diciembre para servidores web Windows con IIS y ASP.NET sobre .NET Framework. CERT-EU recoge explotación observada de CVE-2026-142748 y señala que Microsoft confirmó la explotación activa de CVE-2026-105519, corregida con una actualización urgente de IIS el 10 de diciembre.",
+      "why": "CERT-EU recomienda priorizar los servidores IIS expuestos a internet y aplicar las actualizaciones de .NET Framework y Windows que correspondan. Su aviso identifica los entornos afectados y enlaza los parches.",
+      "sources": [
+        [
+          "Aviso y parches de CERT-EU",
+          "https://www.cert.europa.eu/publications/security-advisories/2026-024/"
+        ]
+      ]
+    },
+    {
+      "id": 3,
+      "en": {
+        "topic": "AI",
+        "title": "OpenAI releases GPT-6.3 Astra",
+        "what": "OpenAI announced GPT-6.3 Astra on December 11. The model is rolling out to eligible users in ChatGPT and Codex and is available through the Responses and Chat Completions APIs.",
+        "why": "OpenAI highlights improvements in coding, visual design and analysis. The staggered rollout means availability in the app can vary by account.",
+        "source_names": [
+          "OpenAI release notes"
+        ]
+      },
+      "topic": "IA",
+      "title": "OpenAI presenta GPT-6.3 Astra",
+      "what": "OpenAI anunció GPT-6.3 Astra el 11 de diciembre. El modelo está llegando a los usuarios elegibles de ChatGPT y Codex y está disponible a través de las API Responses y Chat Completions.",
+      "why": "OpenAI destaca mejoras en programación, diseño visual y análisis. El despliegue gradual hace que la disponibilidad en la aplicación pueda variar según la cuenta.",
+      "sources": [
+        [
+          "Notas de versión de OpenAI",
+          "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+        ]
+      ]
+    },
+    {
+      "id": 4,
+      "en": {
+        "topic": "Bitcoin",
+        "title": "Bitcoin developers propose a cryptography upgrade",
+        "what": "Bitcoin Optech covered an initial design from ten developers for a new Bitcoin output type that would support post-quantum signatures. The authors intend to develop draft Bitcoin Improvement Proposals.",
+        "why": "The proposal gives the community a concrete design to evaluate. Adoption and any migration path remain open questions.",
+        "source_names": [
+          "Bitcoin Optech #435"
+        ]
+      },
+      "topic": "Bitcoin",
+      "title": "Desarrolladores de Bitcoin proponen actualizar su criptografía",
+      "what": "Bitcoin Optech recogió el diseño inicial de diez desarrolladores para un nuevo tipo de salida en Bitcoin que admitiría firmas poscuánticas. Los autores quieren convertir el diseño en borradores de propuestas de mejora de Bitcoin.",
+      "why": "La propuesta ofrece a la comunidad un diseño concreto que evaluar. La adopción y la forma de migrar siguen abiertas.",
+      "sources": [
+        [
+          "Bitcoin Optech n.º 435",
+          "https://bitcoinops.org/en/newsletters/2026/12/11/"
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "en": {
+        "topic": "Cloud & web",
+        "title": "Cloudflare plans to share site-discovery signals by default",
+        "what": "Cloudflare announced that it plans to roll out a setting for sharing site and page signals across all plans from January 15, 2027. Site owners will be able to turn it off in the dashboard.",
+        "why": "The change could help search and AI services discover public pages. Site owners can review whether they want to share these signals before the rollout.",
+        "source_names": [
+          "Cloudflare announcement"
+        ]
+      },
+      "topic": "Cloud y web",
+      "title": "Cloudflare compartirá por defecto señales para descubrir sitios web",
+      "what": "Cloudflare anunció que prevé extender a todos los planes, desde el 15 de enero de 2027, una opción para compartir señales sobre sitios y páginas. Los administradores podrán desactivarla desde el panel.",
+      "why": "El cambio puede facilitar que buscadores y servicios de IA descubran páginas públicas. Los administradores pueden decidir si quieren compartir esas señales antes del despliegue.",
+      "sources": [
+        [
+          "Anuncio de Cloudflare",
+          "https://blog.cloudflare.com/ai-discovery"
+        ]
+      ]
+    },
+    {
+      "id": 6,
+      "en": {
+        "topic": "Open source & security",
+        "title": "Node.js ships security updates for three supported branches",
+        "what": "On December 9, Node.js shipped 22.24.0, 24.24.0 and 26.15.0. The releases address several security flaws, including CVE-2026-143941, a high-severity issue that can crash affected HTTP/2 servers.",
+        "why": "The fixes are available in all three branches. Maintainers can apply the patched release for their branch and rebuild container images where needed.",
+        "source_names": [
+          "Node.js security release"
+        ]
+      },
+      "topic": "Software abierto y seguridad",
+      "title": "Node.js publica actualizaciones de seguridad para tres ramas",
+      "what": "El 9 de diciembre, Node.js publicó las versiones 22.24.0, 24.24.0 y 26.15.0. Corrigen varios fallos de seguridad, entre ellos CVE-2026-143941, un fallo de gravedad alta que puede tumbar servidores HTTP/2 afectados.",
+      "why": "Hay parches para las tres ramas. Los mantenedores pueden aplicar la versión corregida de su rama y reconstruir las imágenes de contenedor cuando proceda.",
+      "sources": [
+        [
+          "Aviso de seguridad de Node.js",
+          "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases"
+        ]
+      ]
+    },
+    {
+      "id": 7,
+      "en": {
+        "topic": "Blockchain",
+        "title": "The Ethereum Foundation introduces the Ethereum Kernel",
+        "what": "On December 9, the Ethereum Foundation introduced the Ethereum Kernel, an initiative to map the functions that keep Ethereum operational, estimate their maintenance costs and rank funding priorities.",
+        "why": "Funders get a shared way to spot gaps in essential infrastructure, including work that takes years to mature and may lack a commercial sponsor.",
+        "source_names": [
+          "Ethereum Foundation announcement"
+        ]
+      },
+      "topic": "Blockchain",
+      "title": "La Ethereum Foundation presenta Ethereum Kernel",
+      "what": "El 9 de diciembre, la Ethereum Foundation presentó Ethereum Kernel, una iniciativa para identificar las funciones de las que depende Ethereum, estimar su coste de mantenimiento y ordenar las prioridades de financiación.",
+      "why": "Los financiadores ganan una referencia común para detectar carencias en infraestructura esencial, incluido trabajo que tarda años en madurar y puede carecer de patrocinador comercial.",
+      "sources": [
+        [
+          "Anuncio de la Ethereum Foundation",
+          "https://blog.ethereum.org/2026/12/09/introducing-kernel"
+        ]
+      ]
+    }
+  ]
+}
