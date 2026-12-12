@@ -34,3 +34,9 @@ Añade `--guardar` al aprobar una edición para incorporar su Markdown bilingüe
 `editorial/` conserva las candidatas y sus fuentes. `content/editions/` conserva las ediciones aprobadas en inglés y español. Guarda ambas traducciones en el mismo commit al cerrar una semana. El tema, la configuración y los scripts también se versionan para que Hugo pueda reconstruir el sitio.
 
 El HTML compilado se genera en `build/` para la vista previa o el despliegue. Ese directorio está ignorado por Git.
+
+## Publicar en el VPS
+
+Después de guardar y versionar la edición, ejecuta `python3 publicar.py`. El comando compila el commit actual con Hugo, transfiere el sitio estático al VPS con la clave SSH del Mac y comprueba las portadas HTTPS en ambos idiomas. Si falla la comprobación, recupera la versión anterior.
+
+El VPS autoriza a `pablo` a ejecutar sin contraseña únicamente `/usr/local/sbin/tech-news-week-publish`, instalado como `root` a partir de `ops/publicar-vps.py`. El comando acepta un ZIP de archivos estáticos por la entrada estándar y actualiza la versión servida por Caddy. La instalación o modificación del publicador requiere acceso administrativo.
