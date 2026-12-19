@@ -1,0 +1,168 @@
+{
+  "date": "2026-12-18",
+  "titles": {
+    "en": "Tech News Week · Dec 12–Dec 18, 2026",
+    "es": "Noticias de tecnología · 12 dic–18 dic 2026"
+  },
+  "stories": [
+    {
+      "id": 1,
+      "en": {
+        "topic": "AI",
+        "title": "OpenAI introduces Skydive for macOS",
+        "what": "On December 14, OpenAI began rolling out Skydive in the ChatGPT desktop app for macOS, where users can interact with their computer in real time through text or voice. The initial rollout covers eligible Pro users outside the EEA, UK and Switzerland, and Business Premium users worldwide.",
+        "why": "Computer interaction gives an AI assistant another way to help with tasks across desktop applications. Availability depends on the account and region.",
+        "source_names": [
+          "OpenAI announcement"
+        ]
+      },
+      "topic": "IA",
+      "title": "OpenAI presenta Skydive para macOS",
+      "what": "El 14 de diciembre, OpenAI comenzó a desplegar Skydive en la aplicación de escritorio de ChatGPT para macOS, que permite interactuar con el ordenador en tiempo real mediante texto o voz. El despliegue inicial cubre a usuarios Pro fuera del EEE, Reino Unido y Suiza, y a usuarios Business Premium de todo el mundo.",
+      "why": "La interacción con el ordenador ofrece al asistente otra forma de ayudar con tareas en aplicaciones de escritorio. La disponibilidad depende de la cuenta y la región.",
+      "sources": [
+        [
+          "Anuncio de OpenAI",
+          "https://openai.com/index/meet-skydive/"
+        ]
+      ]
+    },
+    {
+      "id": 2,
+      "en": {
+        "topic": "AI",
+        "title": "Google introduces Gemini Live Duplex 1",
+        "what": "On December 16, Google introduced Gemini Live 1 and Gemini Live Duplex 1, with simultaneous listening and speaking. Developers can access the new technology through Google AI Studio and the Live Interactions API.",
+        "why": "Full-duplex conversations can make interactive voice applications more responsive when people interrupt or change direction.",
+        "source_names": [
+          "Google announcement"
+        ]
+      },
+      "topic": "IA",
+      "title": "Google presenta Gemini Live Duplex 1",
+      "what": "El 16 de diciembre, Google presentó Gemini Live 1 y Gemini Live Duplex 1, con capacidad de escuchar y hablar simultáneamente. Los desarrolladores pueden acceder a la nueva tecnología desde Google AI Studio y la API Live Interactions.",
+      "why": "Las conversaciones bidireccionales simultáneas pueden mejorar la capacidad de respuesta de aplicaciones de voz cuando el usuario interrumpe o cambia de tema.",
+      "sources": [
+        [
+          "Anuncio de Google",
+          "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+        ]
+      ]
+    },
+    {
+      "id": 3,
+      "en": {
+        "topic": "Cloud",
+        "title": "AWS opens its first region in Chile",
+        "what": "On December 14, AWS opened its South America (Chile) region with three availability zones, its third region in Latin America.",
+        "why": "Local cloud infrastructure gives organizations in the area more options for deploying workloads closer to users and keeping data in the country.",
+        "source_names": [
+          "AWS announcement"
+        ]
+      },
+      "topic": "Cloud",
+      "title": "AWS abre su primera región en Chile",
+      "what": "El 14 de diciembre, AWS inauguró su región Sudamérica (Chile), con tres zonas de disponibilidad. Es su tercera región en Latinoamérica.",
+      "why": "La infraestructura local ofrece a las organizaciones de la zona más opciones para desplegar servicios cerca de sus usuarios y mantener datos dentro del país.",
+      "sources": [
+        [
+          "Anuncio de AWS",
+          "https://aws.amazon.com/blogs/infrastructure-sustainability/now-open-aws-south-america-chile-region/"
+        ]
+      ]
+    },
+    {
+      "id": 4,
+      "en": {
+        "topic": "Open source",
+        "title": "Kubernetes 1.38 is released",
+        "what": "Kubernetes 1.38 arrived on December 16 with 69 enhancements, 12 of them reaching stable status. The release also moves kubectl toward OpenAPI v3 and server-side validation.",
+        "why": "Cluster operators and tooling developers can assess the changes as they plan upgrades to their Kubernetes infrastructure.",
+        "source_names": [
+          "Kubernetes release announcement"
+        ]
+      },
+      "topic": "Software abierto",
+      "title": "Kubernetes publica la versión 1.38",
+      "what": "Kubernetes 1.38 llegó el 16 de diciembre con 69 mejoras, 12 de ellas en estado estable. La versión también adopta OpenAPI v3 y la validación en el servidor para kubectl.",
+      "why": "Los operadores de clústeres y desarrolladores de herramientas pueden evaluar estos cambios al planificar las actualizaciones de su infraestructura Kubernetes.",
+      "sources": [
+        [
+          "Anuncio de Kubernetes",
+          "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/"
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "en": {
+        "topic": "Blockchain & cloud",
+        "title": "Google Cloud retires its managed blockchain node services",
+        "what": "Google Cloud set December 15 as the shutdown date for Blockchain Node Engine and Blockchain RPC. Its release notes say existing nodes and endpoints will be deleted and direct customers to migration partner Quicknode.",
+        "why": "Applications relying on these endpoints need replacement infrastructure. The shutdown illustrates the operational dependency on managed blockchain services.",
+        "source_names": [
+          "Google Cloud release notes"
+        ]
+      },
+      "topic": "Blockchain y cloud",
+      "title": "Google Cloud retira sus servicios gestionados de nodos blockchain",
+      "what": "Google Cloud fijó el 15 de diciembre como fecha de cierre de Blockchain Node Engine y Blockchain RPC. Sus notas indican que se eliminarán los nodos y endpoints existentes y remiten a los clientes al proveedor asociado Quicknode.",
+      "why": "Las aplicaciones que dependan de estos endpoints necesitan infraestructura alternativa. El cierre pone de relieve la dependencia operativa de los servicios gestionados de blockchain.",
+      "sources": [
+        [
+          "Notas de versión de Google Cloud",
+          "https://cloud.google.com/blockchain-node-engine/docs/release-notes"
+        ]
+      ]
+    },
+    {
+      "id": 6,
+      "en": {
+        "topic": "Bitcoin & security",
+        "title": "Core Lightning 26.12 brings important security fixes",
+        "what": "Core Lightning released version 26.12 on December 15, with improvements to payments, routing and security. The same security fixes are available in version 26.06.11 for operators remaining on the previous branch.",
+        "why": "Maintainers strongly recommend upgrading. They have temporarily withheld some security details to give Lightning Network participants time to install the fixes.",
+        "source_names": [
+          "Core Lightning release"
+        ]
+      },
+      "topic": "Bitcoin y seguridad",
+      "title": "Core Lightning 26.12 incluye importantes correcciones de seguridad",
+      "what": "Core Lightning publicó la versión 26.12 el 15 de diciembre, con mejoras en pagos, enrutamiento y seguridad. Las mismas correcciones de seguridad están disponibles en la versión 26.06.11 para operadores que permanezcan en la rama anterior.",
+      "why": "Los mantenedores recomiendan actualizar y han reservado temporalmente parte de los detalles de seguridad para dar tiempo a los participantes de Lightning Network a instalar las correcciones.",
+      "sources": [
+        [
+          "Versión de Core Lightning",
+          "https://github.com/ElementsProject/lightning/releases/tag/v26.12"
+        ]
+      ]
+    },
+    {
+      "id": 7,
+      "en": {
+        "topic": "Cybersecurity",
+        "title": "CISA confirms exploitation of a critical VMware vCenter flaw",
+        "what": "On December 15, CISA added CVE-2026-123903 to its Known Exploited Vulnerabilities catalog. The vulnerability affects VMware vCenter Server and allows an attacker with network access to bypass authentication in the VMware Directory Service. Broadcom rates it 9.8 out of 10.",
+        "why": "Operators should apply the fixed versions listed in Broadcom’s response matrix. Broadcom lists no workaround, and CISA calls for mitigation and forensic triage under its federal directive.",
+        "source_names": [
+          "Broadcom security advisory",
+          "CISA KEV catalog"
+        ]
+      },
+      "topic": "Ciberseguridad",
+      "title": "CISA confirma la explotación de un fallo crítico de VMware vCenter",
+      "what": "El 15 de diciembre, CISA incorporó CVE-2026-123903 a su catálogo de vulnerabilidades explotadas conocidas. El fallo afecta a VMware vCenter Server y permite a un atacante con acceso de red eludir la autenticación en VMware Directory Service. Broadcom le asigna una puntuación de 9,8 sobre 10.",
+      "why": "Los operadores deben aplicar las versiones corregidas de la matriz de Broadcom. El fabricante no ofrece una mitigación alternativa y CISA solicita medidas de mitigación y análisis forense bajo su directiva federal.",
+      "sources": [
+        [
+          "Aviso de seguridad de Broadcom",
+          "https://support.broadcom.com/web/ecx/support-content-notification/-/external/content/SecurityAdvisories/0/39626"
+        ],
+        [
+          "Catálogo KEV de CISA",
+          "https://github.com/cisagov/kev-data"
+        ]
+      ]
+    }
+  ]
+}
