@@ -1,0 +1,232 @@
+{
+  "date": "2026-12-25",
+  "titles": {
+    "en": "Tech News Week · Dec 19–Dec 25, 2026",
+    "es": "Noticias de tecnología · 19 dic–25 dic 2026"
+  },
+  "stories": [
+    {
+      "id": 1,
+      "en": {
+        "topic": "AI",
+        "title": "OpenAI introduces Voyager and GPT-Ada",
+        "what": "On December 21, OpenAI announced Voyager, a program offering selected companies and research organizations early access to advanced AI models. GPT-Ada is the first model available through the program. OpenAI reports applications in engineering, scientific research and game development.",
+        "why": "The program gives partners an opportunity to evaluate emerging capabilities on real engineering and research projects before a wider rollout.",
+        "source_names": [
+          "OpenAI Voyager",
+          "GPT-Ada in game development"
+        ]
+      },
+      "topic": "IA",
+      "title": "OpenAI presenta Voyager y GPT-Ada",
+      "what": "El 21 de diciembre, OpenAI anunció Voyager, un programa que ofrece acceso anticipado a modelos avanzados de IA a empresas y centros de investigación seleccionados. GPT-Ada es el primer modelo disponible a través del programa. OpenAI señala aplicaciones en ingeniería, investigación científica y desarrollo de videojuegos.",
+      "why": "El programa permite a los socios evaluar nuevas capacidades en proyectos reales de ingeniería e investigación antes de un despliegue más amplio.",
+      "sources": [
+        [
+          "OpenAI Voyager",
+          "https://openai.com/index/voyager/"
+        ],
+        [
+          "GPT-Ada en el desarrollo de videojuegos",
+          "https://openai.com/index/next-generation-game-development/"
+        ]
+      ]
+    },
+    {
+      "id": 2,
+      "en": {
+        "topic": "AI",
+        "title": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6",
+        "what": "On December 21, Anthropic launched Claude Opus 5.6 and Sonnet 5.6. The company reports improvements in coding, analysis and visual work and says both models retain the per-token pricing of their predecessors.",
+        "why": "Teams can evaluate the newer models for complex engineering and everyday knowledge work at existing token prices. Anthropic also describes new safeguards for high-risk research.",
+        "source_names": [
+          "Anthropic announcement"
+        ]
+      },
+      "topic": "IA",
+      "title": "Anthropic publica Claude Opus 5.6 y Sonnet 5.6",
+      "what": "El 21 de diciembre, Anthropic lanzó Claude Opus 5.6 y Sonnet 5.6. Según la compañía, mejoran en programación, análisis y trabajo visual y conservan el precio por token de sus predecesores.",
+      "why": "Los equipos pueden evaluar los nuevos modelos en ingeniería compleja y tareas cotidianas de conocimiento manteniendo los precios por token. Anthropic también describe nuevas salvaguardas para investigaciones de alto riesgo.",
+      "sources": [
+        [
+          "Anuncio de Anthropic",
+          "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+        ]
+      ]
+    },
+    {
+      "id": 3,
+      "en": {
+        "topic": "Cloud",
+        "title": "AWS introduces fifth-generation Elastic Fabric Adapter",
+        "what": "AWS introduced EFAv5 on December 21. Built on the AWS Nitro System, the fifth generation of Elastic Fabric Adapter is available on EC2 P7n UltraServers and Trn3SR, Trn4 and C9gn instances.",
+        "why": "Efficient communication between compute nodes matters for distributed AI training, inference and high-performance computing. The new interface targets these workloads.",
+        "source_names": [
+          "AWS engineering blog"
+        ]
+      },
+      "topic": "Cloud",
+      "title": "AWS presenta la quinta generación de Elastic Fabric Adapter",
+      "what": "AWS presentó EFAv5 el 21 de diciembre. La quinta generación de Elastic Fabric Adapter, basada en AWS Nitro System, está disponible en EC2 P7n UltraServers y en las instancias Trn3SR, Trn4 y C9gn.",
+      "why": "La comunicación eficiente entre nodos de cómputo es importante para el entrenamiento distribuido de IA, la inferencia y la computación de alto rendimiento. La nueva interfaz está orientada a estas cargas.",
+      "sources": [
+        [
+          "Blog de ingeniería de AWS",
+          "https://aws.amazon.com/blogs/machine-learning/introducing-efav5-nearly-a-decade-of-engineering-in-the-making/"
+        ]
+      ]
+    },
+    {
+      "id": 4,
+      "en": {
+        "topic": "Open source",
+        "title": "Linux kernel 7.4 officially released",
+        "what": "Linux 7.4 became the mainline kernel on December 20, as recorded by kernel.org. The release includes updated drivers and changes to core kernel subsystems, including new hardware support.",
+        "why": "The release provides a new upstream baseline for Linux distributions and hardware developers. Distribution users can follow their distribution’s packaged kernel updates.",
+        "source_names": [
+          "Linux Kernel Archives"
+        ]
+      },
+      "topic": "Software abierto",
+      "title": "Linux publica oficialmente el kernel 7.4",
+      "what": "Linux 7.4 se convirtió en la versión principal del kernel el 20 de diciembre según kernel.org. Incluye actualizaciones de controladores y cambios en subsistemas del núcleo, entre ellos compatibilidad con nuevo hardware.",
+      "why": "La versión ofrece una nueva base de desarrollo para distribuciones Linux y fabricantes de hardware. Los usuarios pueden seguir las actualizaciones del kernel que publique su distribución.",
+      "sources": [
+        [
+          "Archivo oficial del kernel Linux",
+          "https://www.kernel.org/"
+        ]
+      ]
+    },
+    {
+      "id": 5,
+      "en": {
+        "topic": "Cloud & cybersecurity",
+        "title": "Cloudflare announces Autonomous WAF",
+        "what": "On December 22, Cloudflare announced Autonomous WAF, a web application firewall capability that analyzes request patterns over time to detect coordinated attacks. It is available in closed beta, with options for reviewing proposed rules or applying temporary rules automatically.",
+        "why": "Cloudflare’s incident response teams report seeing attackers use AI agents to accelerate campaigns. Detecting suspicious activity across multiple requests can help defend applications against these changing attack patterns.",
+        "source_names": [
+          "Autonomous WAF announcement",
+          "Cloudflare threat observations"
+        ]
+      },
+      "topic": "Cloud y ciberseguridad",
+      "title": "Cloudflare anuncia Autonomous WAF",
+      "what": "El 22 de diciembre, Cloudflare anunció Autonomous WAF, una capacidad de su firewall de aplicaciones web que analiza patrones de peticiones a lo largo del tiempo para detectar ataques coordinados. Está disponible en beta cerrada, con opciones para revisar reglas propuestas o aplicar reglas temporales automáticamente.",
+      "why": "Los equipos de respuesta a incidentes de Cloudflare informan de atacantes que utilizan agentes de IA para acelerar sus campañas. Detectar actividad sospechosa entre múltiples peticiones puede ayudar a defender las aplicaciones frente a patrones de ataque cambiantes.",
+      "sources": [
+        [
+          "Anuncio de Autonomous WAF",
+          "https://blog.cloudflare.com/autonomous-waf"
+        ],
+        [
+          "Observaciones de amenazas de Cloudflare",
+          "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/"
+        ]
+      ]
+    },
+    {
+      "id": 6,
+      "en": {
+        "topic": "Cybersecurity",
+        "title": "Apple patches a targeted iPhone zero-day",
+        "what": "Apple released iOS 27.3.1 and iPadOS 27.3.1 on December 21. The updates fix CVE-2026-145459, a flaw in MobileBackup that can enable arbitrary code execution. Apple reports possible exploitation in targeted attacks against individuals on iOS versions before 27.3. CISA added the CVE to its Known Exploited Vulnerabilities catalog on December 22.",
+        "why": "The update covers iPhone 11 and later and supported iPads listed in Apple’s advisory. Users should install the applicable security update and follow Apple’s guidance for older device branches.",
+        "source_names": [
+          "Apple security advisory",
+          "CISA KEV catalog"
+        ]
+      },
+      "topic": "Ciberseguridad",
+      "title": "Apple corrige un fallo de día cero en iPhone",
+      "what": "Apple publicó iOS 27.3.1 y iPadOS 27.3.1 el 21 de diciembre. Las actualizaciones corrigen CVE-2026-145459, un fallo en MobileBackup que puede permitir la ejecución de código arbitrario. Apple informa de posible explotación en ataques dirigidos contra personas concretas en versiones de iOS anteriores a 27.3. CISA incorporó el CVE a su catálogo de vulnerabilidades explotadas conocidas el 22 de diciembre.",
+      "why": "La actualización cubre iPhone 11 y posteriores y los iPad compatibles enumerados en el aviso de Apple. Los usuarios deben instalar la actualización de seguridad correspondiente y consultar las indicaciones de Apple para ramas de dispositivos anteriores.",
+      "sources": [
+        [
+          "Aviso de seguridad de Apple",
+          "https://support.apple.com/en-us/150281"
+        ],
+        [
+          "Catálogo KEV de CISA",
+          "https://github.com/cisagov/kev-data"
+        ]
+      ]
+    },
+    {
+      "id": 7,
+      "en": {
+        "topic": "Cybersecurity",
+        "title": "CISA confirms exploitation of a critical ServiceNow vulnerability",
+        "what": "CISA added CVE-2026-138442 to its Known Exploited Vulnerabilities catalog on December 22. The critical vulnerability affects ServiceNow AI Platform and can allow an unauthenticated attacker to execute unauthorized code. ServiceNow reported limited exploitation before remediation and says it updated hosted instances and provided fixes to partners and self-hosted customers.",
+        "why": "Self-hosted and partner-managed deployments should apply the appropriate fixed build in the vendor advisory. Organizations should follow the vendor’s guidance and review relevant notifications for signs of earlier compromise.",
+        "source_names": [
+          "ServiceNow advisory KB3241765",
+          "CISA KEV catalog"
+        ]
+      },
+      "topic": "Ciberseguridad",
+      "title": "CISA confirma la explotación de un fallo crítico en ServiceNow",
+      "what": "CISA incorporó CVE-2026-138442 a su catálogo de vulnerabilidades explotadas conocidas el 22 de diciembre. El fallo crítico afecta a ServiceNow AI Platform y puede permitir a un atacante sin autenticar ejecutar código no autorizado. ServiceNow informó de explotación limitada antes de la corrección e indica que actualizó las instancias alojadas y facilitó parches a socios y clientes con instalaciones propias.",
+      "why": "Las instalaciones propias y gestionadas por socios deben aplicar la versión corregida indicada en el aviso del fabricante. Las organizaciones deben seguir las indicaciones del proveedor y revisar las notificaciones pertinentes para detectar posibles indicios de compromiso previo.",
+      "sources": [
+        [
+          "Aviso KB3241765 de ServiceNow",
+          "https://support.servicenow.com/kb?id=kb_article_view&sysparm_article=KB3241765"
+        ],
+        [
+          "Catálogo KEV de CISA",
+          "https://github.com/cisagov/kev-data"
+        ]
+      ]
+    },
+    {
+      "id": 8,
+      "en": {
+        "topic": "Blockchain",
+        "title": "Binance, KGI Financial and BNB Chain explore asset tokenization",
+        "what": "On December 23, the three organizations announced a memorandum of understanding to explore collaboration on tokenizing real-world assets, digital asset banking, stablecoin infrastructure and cross-border financial services.",
+        "why": "The agreement creates a framework for potential financial infrastructure projects involving a traditional financial group and a public blockchain. Specific products and launch dates remain to be announced.",
+        "source_names": [
+          "BNB Chain announcement"
+        ]
+      },
+      "topic": "Blockchain",
+      "title": "Binance, KGI Financial y BNB Chain exploran la tokenización de activos",
+      "what": "El 23 de diciembre, las tres organizaciones anunciaron un memorando de entendimiento para explorar la colaboración en tokenización de activos del mundo real, servicios bancarios de activos digitales, infraestructura de monedas estables y servicios financieros transfronterizos.",
+      "why": "El acuerdo establece un marco para estudiar posibles proyectos de infraestructura financiera entre un grupo financiero tradicional y una blockchain pública. Los productos concretos y las fechas de lanzamiento siguen pendientes de anuncio.",
+      "sources": [
+        [
+          "Anuncio de BNB Chain",
+          "https://www.bnbchain.org/en/blog/bnb-chain-partners-with-kgi-financial-and-binance-to-explore-tokenization"
+        ]
+      ]
+    },
+    {
+      "id": 9,
+      "en": {
+        "topic": "Bitcoin",
+        "title": "Bitcoin Optech reviews the major technical advances of 2026",
+        "what": "On December 22, Bitcoin Optech published a podcast recap of its annual technical review. The episode covers Bitcoin protocol research, cryptography, wallet backups, payment channels and major releases of infrastructure software.",
+        "why": "The discussion gives developers and node operators a consolidated view of the technical progress and open proposals shaping Bitcoin’s ecosystem.",
+        "source_names": [
+          "Bitcoin Optech podcast",
+          "Bitcoin Optech year-in-review"
+        ]
+      },
+      "topic": "Bitcoin",
+      "title": "Bitcoin Optech repasa los avances técnicos de 2026",
+      "what": "El 22 de diciembre, Bitcoin Optech publicó un episodio de su pódcast dedicado a su revisión técnica anual. El episodio aborda la investigación del protocolo Bitcoin, la criptografía, las copias de seguridad de carteras, los canales de pago y los principales lanzamientos del software de infraestructura.",
+      "why": "El debate ofrece a los desarrolladores y operadores de nodos una visión de conjunto de los avances técnicos y las propuestas abiertas que marcan la evolución del ecosistema Bitcoin.",
+      "sources": [
+        [
+          "Pódcast de Bitcoin Optech",
+          "https://bitcoinops.org/en/podcast/2026/12/22/"
+        ],
+        [
+          "Resumen anual de Bitcoin Optech",
+          "https://bitcoinops.org/en/newsletters/2026/12/18/"
+        ]
+      ]
+    }
+  ]
+}
